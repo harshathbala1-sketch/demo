@@ -1,1 +1,1 @@
-print("i am new")
+print("i am new nigger")
